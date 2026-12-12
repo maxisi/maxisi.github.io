@@ -6,7 +6,7 @@ description: a summary&#58; employment, education, publication rankings and advi
 nav: true
 nav_order: 7
 cv_pdf: maxisi_cv.pdf
-cv_pdf_updated: 2026-09-30
+cv_pdf_updated: 2026-12-12
 toc:
   sidebar: left
 ---
